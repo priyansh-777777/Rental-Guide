@@ -1,0 +1,180 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family: 'Poppins',sans-serif;
+}
+.app{
+  min-height:100vh;
+
+  background:
+  radial-gradient(
+    circle at top,
+    #151515,
+    #000 60%
+  );
+
+  display:flex;
+  justify-content:center;
+  align-items:center;
+}
+.hero{
+  text-align:center;
+}
+
+.hero h1{
+  color:white;
+  font-size:3rem;
+  font-weight:700;
+}
+
+.hero p{
+  color:#a0a0a0;
+  margin-top:10px;
+  margin-bottom:50px;
+}
+
+.login-card{
+  width:420px;
+
+  background:rgba(20,20,20,0.75);
+
+  backdrop-filter:blur(10px);
+
+  border:1px solid rgba(255,255,255,0.08);
+
+  border-radius:24px;
+
+  padding:40px;
+
+  display:flex;
+  flex-direction:column;
+
+  gap:20px;
+
+  box-shadow:
+    0 0 40px rgba(255,255,255,0.03);
+}
+.login-card h2{
+  color:white;
+  margin-bottom:10px;
+}
+
+.login-card input{
+  height:55px;
+
+  background:#1a1a1a;
+
+  border:none;
+
+  border-radius:12px;
+
+  padding:0 15px;
+
+  color:white;
+
+  font-size:1rem;
+}
+
+.login-card input:focus{
+  outline:none;
+  border:1px solid #444;
+}
+.signin-btn{
+  padding:16px 40px;
+  border:none;
+  border-radius:14px;
+
+  background:white;
+  color:black;
+
+  font-size:1rem;
+  font-weight:600;
+
+  cursor:pointer;
+
+  transition:.3s;
+}
+
+.signin-btn:hover{
+  transform:translateY(-3px);
+
+  box-shadow:
+    0 10px 25px rgba(255,255,255,0.15);
+}
+.signin-btn:hover{
+  transform:translateY(-2px);
+}
+
+.signup-text{
+  color:#999;
+  font-size:.9rem;
+}
+.error{
+  color:red;
+  font-size:0.9rem;
+  text-align:left;
+}
+.shop-details{
+  position:absolute;
+
+  top:0;
+  right:0;
+
+  width:350px;
+  height:100vh;
+
+  background:#111;
+
+  color:white;
+
+  padding:30px;
+
+  z-index:1000;
+
+  box-shadow:
+  -5px 0 20px rgba(0,0,0,0.4);
+}
+
+.shop-details h2{
+  margin-bottom:20px;
+}
+
+.shop-details p{
+  margin-bottom:15px;
+}
+
+.shop-details button{
+  margin-top:20px;
+
+  width:100%;
+
+  padding:15px;
+
+  border:none;
+
+  border-radius:12px;
+
+  background:white;
+
+  color:black;
+
+  cursor:pointer;
+}
+.search-box{
+  position:absolute;
+  top:20px;
+  left:50%;
+  transform:translateX(-50%);
+
+  z-index:1000;
+
+  width:350px;
+
+  padding:12px 20px;
+
+  border:none;
+  border-radius:12px;
+
+  font-size:16px;
+}
